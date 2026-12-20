@@ -1,221 +1,46 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>al13nx studio | Privacy Policy</title>
-  <meta name="description" content="Official global privacy policy for mobile applications and Android launchers published by al13nx studio." />
-  <style>
-    :root {
-      --bg: #000000;
-      --surface: #0a0a0c;
-      --border: #1d1d22;
-      --text: #e8e8ed;
-      --muted: #8e8e98;
-      --accent: #7c3aed;
-      --code-bg: #141418;
-    }
+# al13nx studio
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+Welcome to **al13nx studio**. We build experimental, interactive, and minimalist mobile applications.
 
-    body {
-      background-color: var(--bg);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      line-height: 1.65;
-      padding: 48px 20px 80px;
-      -webkit-font-smoothing: antialiased;
-    }
+## Global Privacy Policy
 
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-    }
+**Last Updated: December 20, 2026**
 
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 28px;
-      margin-bottom: 36px;
-    }
+Your privacy is important to us. This global privacy policy applies to all mobile applications—including custom Android home screen launchers (**VOID: Minimalist Launcher**, **KORTEX: Cyber Minimal Launcher**) and utility applications—published by **al13nx studio** on the Google Play Store.
 
-    .brand-tag {
-      display: inline-block;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.75rem;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 10px;
-    }
+### 1. Local-First Processing & Zero Remote Servers
 
-    h1 {
-      font-size: 2rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-    }
+We do not operate proprietary backend tracking servers or require user accounts. All application settings, pinned home screen shortcuts, focus timers, app containment lists, and visual preferences are stored strictly locally inside your device's internal storage.
 
-    .intro {
-      color: var(--muted);
-      font-size: 1rem;
-    }
+### 2. Home Screen Launcher Permissions (`QUERY_ALL_PACKAGES`)
 
-    .policy-card {
-      background-color: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 32px 28px;
-    }
+When an **al13nx studio** application operates as a custom Android home screen launcher, it requests and utilizes the `android.permission.QUERY_ALL_PACKAGES` permission:
 
-    h2 {
-      font-size: 1.35rem;
-      font-weight: 600;
-      margin-bottom: 6px;
-    }
+- **Core Launcher Purpose:** Reading installed application labels, icons, categories, and package identifiers is strictly required to render your home screen shortcuts, build the searchable app drawer, and manage local focus timers.
+- **Strict On-Device Boundary:** Your catalog of installed applications is processed 100% offline in local device memory. We never upload, transmit, sell, or share your installed package list with any external server or third party.
 
-    .updated {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-bottom: 24px;
-      display: block;
-    }
+### 3. Optional Notification Access (`NotificationListenerService`)
 
-    h3 {
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: #ffffff;
-      margin-top: 28px;
-      margin-bottom: 10px;
-    }
+Certain launcher modes offer an optional notification containment feed or terminal digest. Granting notification access is strictly opt-in via Android system settings:
 
-    p {
-      color: #cccccc;
-      font-size: 0.95rem;
-      margin-bottom: 14px;
-    }
+- Incoming notification metadata is read solely in volatile device memory to display, group, or mute alerts inside your home screen interface.
+- Notification contents, messages, and verification codes are never logged externally, stored on remote servers, or transmitted over the network.
 
-    ul {
-      margin: 10px 0 16px 20px;
-      color: #cccccc;
-      font-size: 0.95rem;
-    }
+### 4. Advertising & In-App Purchases
 
-    li {
-      margin-bottom: 8px;
-    }
+- **Third-Party Advertising (Google AdMob):** Free tiers or optional theme-preview features in certain applications may integrate **Google AdMob** to serve advertisements. When active, Google's SDK may collect device identifiers (such as your Android Advertising ID), coarse IP region, and crash diagnostics to deliver and measure ads under [Google's Privacy & Terms](https://google.com). You can reset or delete your Advertising ID anytime in your Android device's Privacy settings.
+- **In-App Purchases (Google Play Billing):** One-time upgrades and digital unlocks are processed directly by **Google Play Billing**. We never view, process, or store your payment card, UPI, or banking credentials.
 
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.85em;
-      background-color: var(--code-bg);
-      border: 1px solid var(--border);
-      padding: 2px 6px;
-      border-radius: 4px;
-      color: #d8b4fe;
-    }
+### 5. Data Retention & Deletion
 
-    a {
-      color: #a78bfa;
-      text-decoration: none;
-      border-bottom: 1px solid rgba(167, 139, 250, 0.35);
-      transition: border-color 0.15s ease, color 0.15s ease;
-    }
+Because we do not collect or host personal user profiles on external servers, no remote cloud data exists to delete. You can wipe all locally stored application preferences at any time via **Android Settings -> Apps -> Clear Storage** or by uninstalling the application.
 
-    a:hover {
-      color: #c4b5fd;
-      border-bottom-color: #c4b5fd;
-    }
+### 6. Children's Privacy
 
-    footer {
-      margin-top: 40px;
-      text-align: center;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
+Our applications target general audiences and do not knowingly collect personal information from children under the age of 13.
 
-    @media (max-width: 600px) {
-      body {
-        padding: 28px 16px 56px;
-      }
-      .policy-card {
-        padding: 24px 18px;
-      }
-      h1 {
-        font-size: 1.65rem;
-      }
-    }
-  </style>
-</head>
-<body>
-  <main class="container">
-    <header>
-      <span class="brand-tag">SYS // STUDIO_INDEX</span>
-      <h1>al13nx studio</h1>
-      <p class="intro">Welcome to al13nx studio. We build experimental, interactive, and minimalist mobile applications.</p>
-    </header>
+### 7. Support & Contact
 
-    <section class="policy-card">
-      <h2>Global Privacy Policy</h2>
-      <span class="updated">Last Updated: December 20, 2026</span>
+If you have any questions or requests regarding this Privacy Policy, contact us at: **support@al13nx.com**
 
-      <p>
-        Your privacy is important to us. This global privacy policy applies to all mobile applications—including custom Android home screen launchers (<strong>VOID: Minimalist Launcher</strong>, <strong>KORTEX: Cyber Minimal Launcher</strong>) and utility applications—published by <strong>al13nx studio</strong> on the Google Play Store.
-      </p>
-
-      <h3>1. Local-First Processing &amp; Zero Remote Servers</h3>
-      <p>
-        We do not operate proprietary backend tracking servers or require user accounts. All application settings, pinned home screen shortcuts, focus timers, app containment lists, and visual preferences are stored strictly locally inside your device's internal storage.
-      </p>
-
-      <h3>2. Home Screen Launcher Permissions (<code>QUERY_ALL_PACKAGES</code>)</h3>
-      <p>
-        When an <strong>al13nx studio</strong> application operates as a custom Android home screen launcher, it requests and utilizes the <code>android.permission.QUERY_ALL_PACKAGES</code> permission:
-      </p>
-      <ul>
-        <li><strong>Core Launcher Purpose:</strong> Reading installed application labels, icons, categories, and package identifiers is strictly required to render your home screen shortcuts, build the searchable app drawer, and manage local focus timers.</li>
-        <li><strong>Strict On-Device Boundary:</strong> Your catalog of installed applications is processed 100% offline in local device memory. We never upload, transmit, sell, or share your installed package list with any external server or third party.</li>
-      </ul>
-
-      <h3>3. Optional Notification Access (<code>NotificationListenerService</code>)</h3>
-      <p>
-        Certain launcher modes offer an optional notification containment feed or terminal digest. Granting notification access is strictly opt-in via Android system settings:
-      </p>
-      <ul>
-        <li>Incoming notification metadata is read solely in volatile device memory to display, group, or mute alerts inside your home screen interface.</li>
-        <li>Notification contents, messages, and verification codes are never logged externally, stored on remote servers, or transmitted over the network.</li>
-      </ul>
-
-      <h3>4. Advertising &amp; In-App Purchases</h3>
-      <ul>
-        <li><strong>Third-Party Advertising (Google AdMob):</strong> Free tiers or optional theme-preview features in certain applications may integrate <strong>Google AdMob</strong> to serve advertisements. When active, Google's SDK may collect device identifiers (such as your Android Advertising ID), coarse IP region, and crash diagnostics to deliver and measure ads under <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google's Privacy &amp; Terms</a>. You can reset or delete your Advertising ID anytime in your Android device's Privacy settings.</li>
-        <li><strong>In-App Purchases (Google Play Billing):</strong> One-time upgrades and digital unlocks are processed directly by <strong>Google Play Billing</strong>. We never view, process, or store your payment card, UPI, or banking credentials.</li>
-      </ul>
-
-      <h3>5. Data Retention &amp; Deletion</h3>
-      <p>
-        Because we do not collect or host personal user profiles on external servers, no remote cloud data exists to delete. You can wipe all locally stored application preferences at any time via <strong>Android Settings &rarr; Apps &rarr; Clear Storage</strong> or by uninstalling the application.
-      </p>
-
-      <h3>6. Children's Privacy</h3>
-      <p>
-        Our applications target general audiences and do not knowingly collect personal information from children under the age of 13.
-      </p>
-
-      <h3>7. Support &amp; Contact</h3>
-      <p>
-        If you have any questions or requests regarding this Privacy Policy, contact us at:
-        <!--email_off--><a href="mailto:support@al13nx.com">support@al13nx.com</a><!--/email_off-->
-      </p>
-    </section>
-
-    <footer>
-      &copy; 2026 al13nx studio. All rights reserved.
-    </footer>
-  </main>
-</body>
-</html>
+© 2026 al13nx studio. All rights reserved.
